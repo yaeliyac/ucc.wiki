@@ -3,12 +3,12 @@
 ### Allgether
 * [Optimization of Collective Communication Operations in MPICH](https://github.com/user-attachments/files/15533913/OptiColCommOpMPICH.pdf)
 * [Contention-Aware Kernel-Assisted MPI Collectives for Multi-/Many-core Systems](https://github.com/user-attachments/files/15533908/Contention-Aware_Kernel-Assisted_MPI_Collectives_for_Multi-_Many-Core_Sys.pdf)
-* [Sparbit: a new logarithmic-cost and data locality-aware MPI Allgather algorithm](https://github.com/user-attachments/files/15533899/allgather_sparbit.pdf)
+* Sparbit implementation - [Sparbit: a new logarithmic-cost and data locality-aware MPI Allgather algorithm](https://github.com/user-attachments/files/15533899/allgather_sparbit.pdf)
 * [A Locality-Aware Bruck Allgather](https://github.com/user-attachments/files/15533905/bruck_allgather.pdf)
 * [Novel Multilevel K-Nomial Allgather on CORE-Direct Systems](https://github.com/user-attachments/files/15533911/K-Nomial-Allgather.pdf)
 
 ### Allreduce
-* [A Doubly-pipelined, Dual-root Reduction-to-all Algorithm and Implementation](https://github.com/user-attachments/files/15533900/allreduce_dbt.pdf)
+* Double Binary Tree - [A Doubly-pipelined, Dual-root Reduction-to-all Algorithm and Implementation](https://github.com/user-attachments/files/15533900/allreduce_dbt.pdf)
 * [An optimisation of allreduce communication in message-passing systems](https://github.com/user-attachments/files/15533902/allreduce2pdf.pdf)
 * [More Efficient Reduction Algorithms for Non-power-of-two Number of Processors in Message-Passing Parallel Systems](https://github.com/user-attachments/files/15533916/reduction_rolf_jesper10.pdf)
 * [Optimization of Collective Reduction Operations](https://github.com/user-attachments/files/15533901/allreduce_reduce.pdf)
