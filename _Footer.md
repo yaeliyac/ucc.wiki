@@ -17,7 +17,7 @@
 * [A Visual Guide to MPI All-to-all](https://github.com/user-attachments/files/15533910/curriculum.pdf)
 * [Optimization of Collective Communication Operations in MPICH](https://github.com/user-attachments/files/15533913/OptiColCommOpMPICH.pdf)
 * [Contention-Aware Kernel-Assisted MPI Collectives for Multi-/Many-core Systems](https://github.com/user-attachments/files/15533908/Contention-Aware_Kernel-Assisted_MPI_Collectives_for_Multi-_Many-Core_Sys.pdf)
-* [Exploring the All-To-All Collective Optimization Space with ConnectX CORE-Direct](https://github.com/user-attachments/files/15533898/All-to-All_Collective_Optimization_Space_ConnectX_CORE.pdf)
+* Ring & Bruck explenation - [Exploring the All-To-All Collective Optimization Space with ConnectX CORE-Direct](https://github.com/user-attachments/files/15533898/All-to-All_Collective_Optimization_Space_ConnectX_CORE.pdf)
 
 ### Broadcast
 * [Design and Implementation of Broadcast Algorithms for Extreme-Scale Systems](https://github.com/user-attachments/files/15533903/bcast.pdf)
