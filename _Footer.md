@@ -1,7 +1,7 @@
 ## Collectives Papers
 
 ### Allgether
-* [Optimization of Collective Communication Operations in MPICH](https://github.com/user-attachments/files/15533913/OptiColCommOpMPICH.pdf)
+* Ring, Recursive Doubling, Bruck - [Optimization of Collective Communication Operations in MPICH](https://github.com/user-attachments/files/15533913/OptiColCommOpMPICH.pdf)
 * [Contention-Aware Kernel-Assisted MPI Collectives for Multi-/Many-core Systems](https://github.com/user-attachments/files/15533908/Contention-Aware_Kernel-Assisted_MPI_Collectives_for_Multi-_Many-Core_Sys.pdf)
 * Sparbit implementation - [Sparbit: a new logarithmic-cost and data locality-aware MPI Allgather algorithm](https://github.com/user-attachments/files/15533899/allgather_sparbit.pdf)
 * [A Locality-Aware Bruck Allgather](https://github.com/user-attachments/files/15533905/bruck_allgather.pdf)
@@ -11,13 +11,14 @@
 * Double Binary Tree - [A Doubly-pipelined, Dual-root Reduction-to-all Algorithm and Implementation](https://github.com/user-attachments/files/15533900/allreduce_dbt.pdf)
 * [An optimisation of allreduce communication in message-passing systems](https://github.com/user-attachments/files/15533902/allreduce2pdf.pdf)
 * [More Efficient Reduction Algorithms for Non-power-of-two Number of Processors in Message-Passing Parallel Systems](https://github.com/user-attachments/files/15533916/reduction_rolf_jesper10.pdf)
-* Binary Tree & Binary Blocks & Ring & Recursive Halving and Doubling - [Optimization of Collective Reduction Operations](https://github.com/user-attachments/files/15533901/allreduce_reduce.pdf)
+* Binary Tree, Binary Blocks, Ring, Recursive Halving and Doubling - [Optimization of Collective Reduction Operations](https://github.com/user-attachments/files/15533901/allreduce_reduce.pdf)
+* Sra knomial - [Optimization of Collective Communication Operations in MPICH](https://github.com/user-attachments/files/15533913/OptiColCommOpMPICH.pdf)
 
 ### All to all
 * [A Visual Guide to MPI All-to-all](https://github.com/user-attachments/files/15533910/curriculum.pdf)
-* [Optimization of Collective Communication Operations in MPICH](https://github.com/user-attachments/files/15533913/OptiColCommOpMPICH.pdf)
+* Bruck, Pairwise - [Optimization of Collective Communication Operations in MPICH](https://github.com/user-attachments/files/15533913/OptiColCommOpMPICH.pdf)
 * [Contention-Aware Kernel-Assisted MPI Collectives for Multi-/Many-core Systems](https://github.com/user-attachments/files/15533908/Contention-Aware_Kernel-Assisted_MPI_Collectives_for_Multi-_Many-Core_Sys.pdf)
-* Ring & Bruck explenation - [Exploring the All-To-All Collective Optimization Space with ConnectX CORE-Direct](https://github.com/user-attachments/files/15533898/All-to-All_Collective_Optimization_Space_ConnectX_CORE.pdf)
+* Ring & Bruck - [Exploring the All-To-All Collective Optimization Space with ConnectX CORE-Direct](https://github.com/user-attachments/files/15533898/All-to-All_Collective_Optimization_Space_ConnectX_CORE.pdf)
 
 ### Broadcast
 * [Design and Implementation of Broadcast Algorithms for Extreme-Scale Systems](https://github.com/user-attachments/files/15533903/bcast.pdf)
@@ -38,6 +39,7 @@
 ### Reduce-Scatter
 * Binary Tree & Binary Blocks & Ring & Recursive Halving and Doubling - [Optimization of Collective Communication Operations in MPICH](https://github.com/user-attachments/files/15533913/OptiColCommOpMPICH.pdf)
 * [An optimisation of allreduce communication in message-passing systems](https://github.com/user-attachments/files/15533902/allreduce2pdf.pdf)
+* K-nomial adaptation - [Optimization of Collective Communication Operations in MPICH](https://github.com/user-attachments/files/15533913/OptiColCommOpMPICH.pdf)
 
 
 
