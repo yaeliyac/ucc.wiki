@@ -4,8 +4,8 @@
 * Ring, Recursive Doubling, Bruck - [Optimization of Collective Communication Operations in MPICH](https://github.com/user-attachments/files/15533913/OptiColCommOpMPICH.pdf)
 * [Contention-Aware Kernel-Assisted MPI Collectives for Multi-/Many-core Systems](https://github.com/user-attachments/files/15533908/Contention-Aware_Kernel-Assisted_MPI_Collectives_for_Multi-_Many-Core_Sys.pdf)
 * Sparbit implementation - [Sparbit: a new logarithmic-cost and data locality-aware MPI Allgather algorithm](https://github.com/user-attachments/files/15533899/allgather_sparbit.pdf)
-* [A Locality-Aware Bruck Allgather](https://github.com/user-attachments/files/15533905/bruck_allgather.pdf)
-* [Novel Multilevel K-Nomial Allgather on CORE-Direct Systems](https://github.com/user-attachments/files/15533911/K-Nomial-Allgather.pdf)
+* Bruck - [A Locality-Aware Bruck Allgather](https://github.com/user-attachments/files/15533905/bruck_allgather.pdf)
+* K-nomial - [Novel Multilevel K-Nomial Allgather on CORE-Direct Systems](https://github.com/user-attachments/files/15533911/K-Nomial-Allgather.pdf)
 
 ### Allreduce
 * Double Binary Tree - [A Doubly-pipelined, Dual-root Reduction-to-all Algorithm and Implementation](https://github.com/user-attachments/files/15533900/allreduce_dbt.pdf)
