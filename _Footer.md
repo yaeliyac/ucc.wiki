@@ -1,7 +1,7 @@
 ## Collectives Papers
 
 ### Allgether
-####Bruck
+#### Bruck
 * [Optimization of Collective Communication Operations in MPICH](https://github.com/user-attachments/files/15533913/OptiColCommOpMPICH.pdf)
 * [A Locality-Aware Bruck Allgather](https://github.com/user-attachments/files/15533905/bruck_allgather.pdf)
 ##### Sparbit 
